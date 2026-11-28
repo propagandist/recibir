@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/propagandist/recibir/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/propagandist/recibir/actions/workflows/ci.yml)
 
+> **2026-11-28 に archive しました。** 当社が SendGrid の利用をやめたためです（[#78](https://github.com/propagandist/recibir/issues/78)）。
+> コードはリファレンスとして読める状態のまま残しています。Issue / PR は受け付けません。
+
 SendGrid Event Webhook の受信リファレンス実装。
 Kotlin / Spring Boot 4.1 / jOOQ / PostgreSQL。
 
